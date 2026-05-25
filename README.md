@@ -19,7 +19,7 @@ Explore, learn, and get inspired!
 | [Flashcards Maker](https://github.com/ruthviksharma-d/flashcards-maker) | Create, edit, and study flashcards efficiently. |
 
 ---
-Here's the link to next tier projects : [View](https://github.com/ruthviksharma-d/Tier-2-Intermediate-Projects)
+Here's the link to next tier projects : [View Tier 2 Projects now!!](https://github.com/ruthviksharma-d/Tier-2-Intermediate-Projects)
 
 ### 📣 Why This Collection
 
